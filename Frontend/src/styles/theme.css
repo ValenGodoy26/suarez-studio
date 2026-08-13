@@ -1,0 +1,86 @@
+@font-face {
+  font-family: "StreetWild";
+  src: url("../assets/fonts/StreetWild.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Coolvetica";
+  src: url("../assets/fonts/CoolveticaRg.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #050505;
+  --bg-soft: #0b0b0b;
+  --panel: #101010;
+  --panel-2: #161616;
+
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.14);
+
+  --text: #f5f5f5;
+  --muted: #b5b5b5;
+  --muted-2: #8b8b8b;
+
+  --accent: #e11d2e;
+  --accent-soft: rgba(225, 29, 46, 0.18);
+  --accent-glow: rgba(225, 29, 46, 0.28);
+
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+
+  --shadow-soft: 0 18px 60px rgba(0, 0, 0, 0.35);
+  --shadow-red: 0 0 28px rgba(225, 29, 46, 0.22);
+
+  --container: 1180px;
+  --nav-h: 82px;
+  --transition: 0.25s ease;
+
+  --font-main: "Coolvetica", "Arial Narrow", Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-street: "StreetWild", "Impact", "Trebuchet MS", cursive;
+  --font-ui: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top center, rgba(255, 255, 255, 0.03), transparent 26%),
+    linear-gradient(180deg, #050505 0%, #070707 100%);
+  color: var(--text);
+  font-family: var(--font-main);
+  min-width: 320px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
